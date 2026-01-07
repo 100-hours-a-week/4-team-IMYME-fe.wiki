@@ -425,7 +425,7 @@ Turbopack / Webpack: 코드를 묶어 결과물을 만드는 번들러
 | 설치 속도/디스크 효율 | 보통 | **매우 좋음** |
 | 의존성 “엄격함” (유령 의존성 방지) | 상대적으로 느슨(환경에 따라 우연히 동작) | **엄격**(필요한 의존성만 접근) → 누락을 빨리 잡음 |
 | 툴/생태계 호환성 | **최고**(기본값) | **높음**(node_modules 구조 유지하되 링크 방식) |
-| lockfile/재현 가능한 설치 | package-lock 표준 ([[npm 문서](https://docs.npmjs.com/cli/v9/configuring-npm/package-lock-json?utm_source=chatgpt.com)](https://docs.npmjs.com/cli/v9/configuring-npm/package-lock-json?utm_source=chatgpt.com)) | pnpm-lock 표준 |
+| lockfile/재현 가능한 설치 | package-lock 표준 | pnpm-lock 표준 |
 | 팀 표준화/장기 운영 | 무난 | **무난 + 효율** |
 
 ### 선정 이유
