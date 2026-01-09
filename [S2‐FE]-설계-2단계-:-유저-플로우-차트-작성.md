@@ -2,26 +2,28 @@
 
 ## 1. 로그인
 
-![로그인.png](attachment:f04c3a4a-33e3-449d-b29d-8251a2c4a616:로그인.png)
+![로그인.png](
+<img width="3402" height="1080" alt="로그인" src="https://github.com/user-attachments/assets/56ab2b42-b661-4a1f-97cd-00ef3166f331" />
+)
 
 - 카카오 소셜 로그인
 
 ## 2. 설정창
 
-![설정창.png](attachment:159526ba-db51-4611-a0c9-26c9efa1f1ac:설정창.png)
+![설정창.png](<img width="3950" height="1766" alt="설정창" src="https://github.com/user-attachments/assets/c5e42493-5708-462d-9be2-a860f4744926" />)
 
 - 설정창은 설정 햄버거 버튼이 존재하는 페이지 어디에서든 접근 가능
 
 ## 3. 마이페이지
 
-![마이페이지.png](attachment:543b774e-4cfe-4b96-8c8c-b71f2697d1e9:마이페이지.png)
+![마이페이지.png](<img width="5216" height="1545" alt="마이페이지" src="https://github.com/user-attachments/assets/f45f0752-853c-44d4-a879-78300a0e9f71" />)
 
 - 마이페이지에서 카드 피드백 카드를 열람 가능
     - 이어서 학습하기의 경우 학습 가능 횟수가 남은 경우 선택 가능
 
 ## 4. 레벨업 모드
 
-![레벨업 모드.png](attachment:cc4490f5-4ca3-4c29-8590-fb8a610946ae:레벨업_모드.png)
+![레벨업 모드.png](<img width="5886" height="1456" alt="레벨업 모드" src="https://github.com/user-attachments/assets/98e68c53-8269-45f0-8d4e-d95277be2050" />)
 
 - 개인 학습 기능
 - 첫 학습의 경우, 카드의 이름을 지정 후 이어서 학습하기/종료 중 선택
@@ -29,7 +31,7 @@
 
 ## 5. PvP 모드
 
-![PvP 모드.png](attachment:0c38e7ed-5fc3-4dc6-a844-9d16d3f5fc84:PvP_모드.png)
+![PvP 모드.png](<img width="7836" height="2005" alt="PvP 모드" src="https://github.com/user-attachments/assets/50097dd1-9fed-4c6d-b673-d77d4ef37e10" />)
 
 - 방 만들기 - 호스트
 - 방 입장하기 - 게스트
@@ -37,7 +39,7 @@
 
 ## 6. 챌린지 모드
 
-![챌린지 모드.png](attachment:6f50ab2f-831e-4407-99c4-f429fcadfe17:챌린지_모드.png)
+![챌린지 모드.png](<img width="5052" height="2280" alt="챌린지 모드" src="https://github.com/user-attachments/assets/f7580e44-b091-4f5f-9865-7706bbc55840" />)
 
 - 챌린지 모드는 매일 오후 10시에 접속 가능
 - 하루에 한 번 참여 가능
