@@ -2,28 +2,27 @@
 
 ## 1. 로그인
 
-![로그인.png](
-<img width="3402" height="1080" alt="로그인" src="https://github.com/user-attachments/assets/56ab2b42-b661-4a1f-97cd-00ef3166f331" />
-)
+<img width="3402" height="1080" alt="Image" src="https://github.com/user-attachments/assets/a0274bcb-16db-4829-8c49-7d3d2ef07b31" />
+
 
 - 카카오 소셜 로그인
 
 ## 2. 설정창
 
-![설정창.png](<img width="3950" height="1766" alt="설정창" src="https://github.com/user-attachments/assets/c5e42493-5708-462d-9be2-a860f4744926" />)
+<img width="3950" height="1766" alt="Image" src="https://github.com/user-attachments/assets/eda7b7e5-7d7d-45c4-8980-a8f8593a34e3" />
 
 - 설정창은 설정 햄버거 버튼이 존재하는 페이지 어디에서든 접근 가능
 
 ## 3. 마이페이지
 
-![마이페이지.png](<img width="5216" height="1545" alt="마이페이지" src="https://github.com/user-attachments/assets/f45f0752-853c-44d4-a879-78300a0e9f71" />)
+<img width="5216" height="1545" alt="Image" src="https://github.com/user-attachments/assets/bdd1275e-c2b3-4b90-b4e3-c9d8a7c207e4" />
 
 - 마이페이지에서 카드 피드백 카드를 열람 가능
     - 이어서 학습하기의 경우 학습 가능 횟수가 남은 경우 선택 가능
 
 ## 4. 레벨업 모드
 
-![레벨업 모드.png](<img width="5886" height="1456" alt="레벨업 모드" src="https://github.com/user-attachments/assets/98e68c53-8269-45f0-8d4e-d95277be2050" />)
+<img width="5886" height="1456" alt="Image" src="https://github.com/user-attachments/assets/b0424364-8a8d-4207-ba90-12920b5ff9e2" />
 
 - 개인 학습 기능
 - 첫 학습의 경우, 카드의 이름을 지정 후 이어서 학습하기/종료 중 선택
@@ -31,7 +30,7 @@
 
 ## 5. PvP 모드
 
-![PvP 모드.png](<img width="7836" height="2005" alt="PvP 모드" src="https://github.com/user-attachments/assets/50097dd1-9fed-4c6d-b673-d77d4ef37e10" />)
+<img width="7836" height="2005" alt="Image" src="https://github.com/user-attachments/assets/5c80b3bd-5534-4098-8f5d-da817a97aac0" />
 
 - 방 만들기 - 호스트
 - 방 입장하기 - 게스트
@@ -39,7 +38,7 @@
 
 ## 6. 챌린지 모드
 
-![챌린지 모드.png](<img width="5052" height="2280" alt="챌린지 모드" src="https://github.com/user-attachments/assets/f7580e44-b091-4f5f-9865-7706bbc55840" />)
+<img width="5052" height="2280" alt="Image" src="https://github.com/user-attachments/assets/62a58172-8d56-4e26-b913-45622dbb964f" />
 
 - 챌린지 모드는 매일 오후 10시에 접속 가능
 - 하루에 한 번 참여 가능
