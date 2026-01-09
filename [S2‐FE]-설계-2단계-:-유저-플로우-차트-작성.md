@@ -1,4 +1,5 @@
 [Notion - User Flow Chart](https://www.figma.com/design/2Oza5im7wq6F43xRuX7rvl/MINE---User-Flow-Chart?node-id=11-1056&t=bRVnKkp3cjqMQKWv-1)
+<br />
 [Figma - User Flow Chart](https://www.figma.com/design/2Oza5im7wq6F43xRuX7rvl/MINE---User-Flow-Chart?node-id=11-1056&t=bRVnKkp3cjqMQKWv-1)
 
 ## 1. 로그인
