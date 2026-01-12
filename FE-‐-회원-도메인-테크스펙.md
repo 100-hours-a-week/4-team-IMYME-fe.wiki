@@ -29,9 +29,6 @@
 </ul>
 <h1><strong>목표가 아닌 것 (Non-goals) (Optional)</strong></h1>
 
-<li>
-<p>프로젝트가 불필요하게 커지는 것을 방지하고, 핵심 목표에 집중하도록 돕습니다.
-&lt;/aside&gt;</p>
 </li>
 <li>
 <p>카카오 외 소셜 로그인 지원</p>
@@ -65,14 +62,7 @@
 </li>
 </ul>
 <h1><strong>설계 및 기술 자료 (Architecture and Technical Documentation)</strong></h1>
-<p>&lt;aside&gt;
-💡</p>
-<p><strong>🤔 이 섹션은 왜 필요한가요?</strong></p>
-<ul>
-<li>프론트엔드 구현을 위한 구체적인 기술 계획과 구조를 설명합니다.</li>
-<li>주요 페이지/컴포넌트 구조, 상태 관리 전략, 컴포넌트 설계, API 연동 방식, 비동기처리, SSR 적용범위 등을 명시하여 개발의 방향성을 제시하고 코드의 일관성을 유지합니다.
-&lt;/aside&gt;</li>
-</ul>
+
 <h3>API</h3>
 
 기능 | Method | EndPoint | Request | Response | 비고
@@ -223,14 +213,7 @@
 </li>
 </ul>
 <h1><strong>이외 고려사항들 (Other Considerations) (Optional)</strong></h1>
-<p>&lt;aside&gt;
-💡</p>
-<p><strong>🤔 이 섹션은 왜 필요한가요?</strong></p>
-<ul>
-<li>프론트엔드 개발 시 특별히 신경 써야 할 비기능적 요구사항이나 협업 관련 내용을 다룹니다.</li>
-<li>테스트 전략, UI 일관성 유지 방안, 에러 처리 정책, 로깅/모니터링 계획 등을 포함할 수 있습니다.
-&lt;/aside&gt;</li>
-</ul>
+
 <h3>인증/세션 정책</h3>
 <ul>
 <li>인증은 <strong>AccessToken + RefreshToken 기반</strong>으로 처리한다.</li>
@@ -274,17 +257,7 @@
 <li>Access/Refresh Token, presigned URL, imageKey 등 민감정보는 <strong>콘솔/로그에 출력하지 않는다.</strong></li>
 </ul>
 <h1><strong>함께 논의하고 싶은 내용 (Open Questions) (Optional)</strong></h1>
-<p>&lt;aside&gt;
-💡</p>
-<p><strong>🤔 이 섹션은 왜 필요한가요?</strong></p>
-<ul>
-<li>
-<p>프론트엔드 개발 중 발생하는 기술적/정책적 질문이나 다른 팀(백엔드, 기획, 디자인)과의 협의가 필요한 사항을 명시합니다.</p>
-</li>
-<li>
-<p>구현 전에 불확실한 부분을 해소하고 의사결정을 돕습니다.
-&lt;/aside&gt;</p>
-</li>
+
 <li>
 <p><strong>토큰 재발급 재시도 규칙</strong></p>
 <ul>
@@ -315,10 +288,7 @@
 </li>
 </ul>
 <h1><strong>용어 정의 (Glossary) (Optional)</strong></h1>
-<p>&lt;aside&gt;
-💡</p>
-<p><strong>🤔 이 섹션은 왜 필요한가요?</strong></p>
-<p>&lt;/aside&gt;</p>
+
 <ul>
 <li><strong>OAuth Code</strong>: 카카오 인증 후 콜백 URL로 전달되는 1회성 인증 코드</li>
 <li><strong>Access Token</strong>: API 요청 시 인증을 위해 사용하는 토큰</li>
