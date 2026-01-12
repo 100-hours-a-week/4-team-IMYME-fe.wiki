@@ -1,3 +1,5 @@
+[FE - 회원 도메인 테크스펙 Notion](https://www.notion.so/FE-2e31734cf3f1806db82ae053b6bc79ae?source=copy_link)
+
 <h1><strong>배경 (Background)</strong></h1>
 <h3>프로젝트 목표(Objective)</h3>
 <ul>
