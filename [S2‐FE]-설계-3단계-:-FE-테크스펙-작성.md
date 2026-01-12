@@ -7,3 +7,5 @@
 [FE - 레벨업 모드 도메인 테크스펙 Notion](https://www.notion.so/FE-2e31734cf3f180cf92e8ff0a1d8e0c45?source=copy_link)
 <br />
 [FE - PvP 모드 도메인 테크스펙 Notion](https://www.notion.so/PvP-FE-2e61734cf3f180648acec4d4b042befc?source=copy_link)
+<br />
+[FE - 챌린지 모드 도메인 테크스펙 Notion](https://www.notion.so/FE-2e61734cf3f180f9adeed74cc82c3a18?source=copy_link)
