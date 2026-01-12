@@ -28,13 +28,7 @@
 </li>
 </ul>
 <h1><strong>목표가 아닌 것 (Non-goals) (Optional)</strong></h1>
-<p>&lt;aside&gt;
-💡</p>
-<p><strong>🤔 이 섹션은 왜 필요한가요?</strong></p>
-<ul>
-<li>
-<p>프로젝트의 범위를 명확히 합니다. &quot;이번에는 여기까지 한다&quot;를 정의하여, 관련 있지만 이번 범위에 포함되지 않는 내용을 명시합니다.</p>
-</li>
+
 <li>
 <p>프로젝트가 불필요하게 커지는 것을 방지하고, 핵심 목표에 집중하도록 돕습니다.
 &lt;/aside&gt;</p>
