@@ -1,1 +1,2 @@
 [FE - 테크스펙 Notion](https://www.notion.so/2e31734cf3f1802d89dee06da4fa2c84?source=copy_link)
+[FE - 공통 도메인 테크스펙](https://github.com/100-hours-a-week/4-team-IMYME-fe/wiki/FE-%EA%B3%B5%ED%86%B5-%EB%8F%84%EB%A9%94%EC%9D%B8-%ED%85%8C%ED%81%AC%EC%8A%A4%ED%8E%99)
