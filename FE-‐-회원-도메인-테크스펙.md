@@ -206,9 +206,6 @@
 <li><strong><code>LevelUpModal</code> : 레벨업 모달</strong>
 <ul>
 <li>역할: 레벨업 알림 및 다음 레벨까지 남은 카드 개수 표시</li>
-<li>
-<h2>데이터 로딩 시점:</h2>
-</li>
 </ul>
 </li>
 </ul>
