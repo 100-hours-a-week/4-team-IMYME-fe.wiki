@@ -1,3 +1,5 @@
+[Notion](https://www.notion.so/FE-2e31734cf3f180149612fe5c4dde10bf?source=copy_link)
+
 # **배경 (Background)**
 
 ---
@@ -15,7 +17,8 @@
 
 ---
 
-### **목표가 아닌 것 (Non-goals) (Optional)**
+# **목표가 아닌 것 (Non-goals) (Optional)**
+
 - 다국어 지원
 - 다크 모드
 - 완전한 디자인 시스템(전사급 DS) 구축
