@@ -12,4 +12,5 @@
       <li><a href="https://github.com/100-hours-a-week/4-team-IMYME-fe/wiki/FE-%E2%80%90-%EC%B1%8C%EB%A6%B0%EC%A7%80-%EB%8F%84%EB%A9%94%EC%9D%B8-%ED%85%8C%ED%81%AC%EC%8A%A4%ED%8E%99">챌린지 모드 도메인 테크스펙</a></li>
     </ul>
   </li>
+  <li><a href="https://github.com/100-hours-a-week/4-team-IMYME-fe/wiki/%5BS2%E2%80%90FE%5D-%EC%84%A4%EA%B3%84-4%EB%8B%A8%EA%B3%84-:-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B0%9C%EB%B0%9C-%ED%91%9C%EC%A4%80-%EB%B0%8F-%EA%B5%AC%EC%A1%B0-%EC%84%A4%EA%B3%84">프론트엔드 개발 표준 및 구조 설계</a></li>
 </ul>
